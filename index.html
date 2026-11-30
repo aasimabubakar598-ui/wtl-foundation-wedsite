@@ -1,63 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WTL Foundation — Humanitarian Outreach and Community Support.">
+<title>WTL Foundation — Together, We Can Make a Difference</title>
+<style>
+:root{--forest:#173f32;--green:#27634c;--gold:#c6a45c;--cream:#f8f6f0;--ink:#24362e;--muted:#66766e;--white:#fff;--mint:#e6efe9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit}header{position:sticky;top:0;z-index:10;background:rgba(23,63,50,.97);color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;gap:12px;align-items:center}.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:14px}.brand strong{display:block;letter-spacing:.08em}.brand small{display:block;color:#d5e3da;font-size:12px}nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}.lang{border:1px solid #aec5b7;background:transparent;color:white;border-radius:6px;padding:7px 9px}
+.hero{background:linear-gradient(120deg,#173f32,#2c7053);color:white;padding:92px 5% 85px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-80px;bottom:-160px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(214,189,129,.3);box-shadow:0 0 0 40px rgba(214,189,129,.05),0 0 0 90px rgba(214,189,129,.04)}.hero-inner{max-width:1100px;margin:auto;position:relative;z-index:1}.kicker{color:#dfc57f;text-transform:uppercase;letter-spacing:.16em;font-size:13px;font-weight:700}.hero h1{font-size:clamp(38px,6vw,70px);line-height:1.1;max-width:800px;margin:20px 0}.hero p{max-width:620px;color:#e2ede6;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-block;text-decoration:none;padding:12px 22px;border-radius:7px;font-weight:700}.primary{background:var(--gold);color:#173f32}.secondary{border:1px solid #c6d8cc;color:white}.wrap{max-width:1100px;margin:auto}.section{padding:72px 5%}.section h2{font-size:clamp(28px,4vw,42px);color:var(--forest);line-height:1.2;margin:0 0 18px}.lead{color:var(--muted);max-width:760px}.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}.mission{background:var(--forest);color:white;padding:30px;border-radius:14px}.mission h3{color:var(--gold);margin-top:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}.card{background:white;border:1px solid #e4e9e3;border-radius:13px;padding:25px;box-shadow:0 8px 22px rgba(24,55,42,.04)}.symbol{width:48px;height:48px;border-radius:12px;background:var(--mint);color:var(--green);display:grid;place-items:center;font-size:24px;margin-bottom:16px}.card h3{color:var(--green);margin:0 0 10px}.soft{background:var(--mint)}.project{background:white;border-radius:12px;padding:28px;border-left:4px solid var(--gold);margin-top:22px}.cta{background:#eee5d2;text-align:center}.cta .lead{margin:0 auto}.cta a.email{color:var(--forest);font-weight:700}.footer{background:#102f24;color:#d9e5de;padding:35px 5%}.foot{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot a{color:var(--gold)}.small{font-size:13px;color:#b9cbc1}.menu-btn{display:none;background:transparent;color:white;border:1px solid #adc3b5;border-radius:6px;padding:8px 12px;font-size:16px}
+[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}[dir="rtl"] .project{border-left:0;border-right:4px solid var(--gold)}
+@media(max-width:800px){header{flex-wrap:wrap}.menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding:10px 0}nav.open{display:flex}.hero{padding:70px 6%}.section{padding:55px 6%}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero:after{width:280px;height:280px;right:-130px;bottom:-110px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><div class="logo">WTL</div><div><strong>WTL FOUNDATION</strong><small data-i18n="tag">Humanitarian Outreach &amp; Community Support</small></div></div>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menu</button>
+<nav id="nav"><a href="#home" data-i18n="home">Home</a><a href="#about" data-i18n="aboutNav">About</a><a href="#causes" data-i18n="causesNav">Our Causes</a><a href="#projects" data-i18n="projectsNav">Our Work</a><a href="#involved" data-i18n="involvedNav">Get Involved</a><a href="#contact" data-i18n="contactNav">Contact</a><select class="lang" id="language" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option></select></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div class="kicker" data-i18n="kicker">Compassion • Service • Hope</div><h1 data-i18n="heroTitle">Together, We Can Make a Difference.</h1><p data-i18n="heroText">Standing alongside people and communities in need through compassion, practical support and meaningful humanitarian outreach.</p><div class="actions"><a class="button primary" href="#causes" data-i18n="explore">Explore Our Causes</a><a class="button secondary" href="#contact" data-i18n="connect">Connect With Us</a></div></div></section>
+<section class="section" id="about"><div class="wrap about-grid"><div><h2 data-i18n="aboutTitle">Who We Are</h2><p class="lead" data-i18n="aboutText">WTL Foundation is committed to humanitarian outreach and community support. We believe that kindness, solidarity and responsible action can help build stronger, more hopeful communities.</p><p data-i18n="aboutText2">We aim to work with people, partners and volunteers to support initiatives that respond to human needs and uphold dignity.</p></div><aside class="mission"><h3 data-i18n="missionTitle">Our Mission</h3><p data-i18n="missionText">To serve with compassion, support those facing hardship and encourage lasting positive change through community-centered humanitarian efforts.</p></aside></div></section>
+<section class="section soft" id="causes"><div class="wrap"><h2 data-i18n="causesTitle">Our Causes</h2><p class="lead" data-i18n="causesText">We focus on caring, practical initiatives that can make a meaningful difference.</p><div class="cards">
+<article class="card"><div class="symbol">♡</div><h3 data-i18n="cause1Title">Aid for Those in Need</h3><p data-i18n="cause1Text">Supporting individuals and families experiencing hardship with thoughtful, practical assistance.</p></article>
+<article class="card"><div class="symbol">⌂</div><h3 data-i18n="cause2Title">Community Support</h3><p data-i18n="cause2Text">Encouraging local efforts that nurture care, belonging and community resilience.</p></article>
+<article class="card"><div class="symbol">✦</div><h3 data-i18n="cause3Title">Humanitarian Outreach</h3><p data-i18n="cause3Text">Promoting collaborative initiatives to respond to community needs with dignity and care.</p></article>
+</div></div></section>
+<section class="section" id="projects"><div class="wrap"><h2 data-i18n="projectsTitle">Our Work</h2><p class="lead" data-i18n="projectsText">This space will share updates about our initiatives, activities and community impact as our work grows.</p><div class="project"><h3 data-i18n="projectPlaceholderTitle">Projects and Updates</h3><p data-i18n="projectPlaceholderText">New project announcements and activity reports will be published here. Visit again to follow our journey.</p></div></div></section>
+<section class="section soft" id="involved"><div class="wrap"><h2 data-i18n="involvedTitle">Be Part of the Difference</h2><p class="lead" data-i18n="involvedText">Whether through volunteering, collaboration, sharing our message or offering ideas, every constructive contribution can help strengthen community efforts.</p><div class="cards"><article class="card"><h3 data-i18n="volTitle">Volunteer</h3><p data-i18n="volText">Explore ways to share time and skills in support of humanitarian initiatives.</p></article><article class="card"><h3 data-i18n="partnerTitle">Collaborate</h3><p data-i18n="partnerText">Connect with us to explore partnerships and community-focused projects.</p></article><article class="card"><h3 data-i18n="shareTitle">Share Our Mission</h3><p data-i18n="shareText">Help spread awareness of our work and the importance of compassion.</p></article></div></div></section>
+<section class="section cta" id="contact"><div class="wrap"><h2 data-i18n="contactTitle">Contact WTL Foundation</h2><p class="lead" data-i18n="contactText">For enquiries, collaboration or information, we'd be glad to hear from you.</p><p><strong>Email:</strong> <a class="email" href="mailto:office@wtlaid.org">office@wtlaid.org</a></p><p><strong data-i18n="websiteLabel">Website:</strong> <a class="email" href="https://wtlaid.org">wtlaid.org</a></p><a class="button primary" href="mailto:office@wtlaid.org" data-i18n="emailBtn">Email Us</a></div></section>
+</main>
+<footer class="footer"><div class="foot"><div><strong>WTL FOUNDATION</strong><br><span class="small" data-i18n="tag">Humanitarian Outreach &amp; Community Support</span></div><div class="small">© <span id="year">2026</span> WTL Foundation. <span data-i18n="rights">All rights reserved.</span><br><span data-i18n="slogan">Together, we can make a difference.</span></div></div></footer>
 <script>
-  (function () {
-    const translations = {
-      en: {
-        // Add key-value pairs matching data-i18n="key" attributes in your HTML
-      },
-      ar: {
-        // Add Arabic translations here
-      }
-    };
-
-    window.applyWebsiteLanguage = function (lang) {
-      const selectedLang = translations[lang] ? lang : "en";
-      document.documentElement.lang = selectedLang;
-      document.documentElement.dir = selectedLang === "ar" ? "rtl" : "ltr";
-
-      const dict = translations[selectedLang];
-      document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.getAttribute("data-i18n");
-        if (dict[key]) {
-          el.textContent = dict[key];
-        }
-      });
-
-      try {
-        localStorage.setItem("site_lang", selectedLang);
-      } catch (e) {}
-    };
-
-    function getMenuElement() {
-      return document.getElementById("mobileMenu") || document.querySelector(".mobile-menu");
-    }
-
-    window.toggleMenu = function () {
-      const menu = getMenuElement();
-      if (!menu) return;
-      menu.classList.toggle("open");
-      menu.classList.toggle("active");
-      menu.classList.toggle("hidden");
-    };
-
-    window.closeMenu = function () {
-      const menu = getMenuElement();
-      if (!menu) return;
-      menu.classList.remove("open", "active");
-      menu.classList.add("hidden");
-    };
-
-    document.addEventListener("DOMContentLoaded", () => {
-      let savedLang = "en";
-      try {
-        savedLang = localStorage.getItem("site_lang") || "en";
-      } catch (e) {}
-
-      const selector = document.querySelector('select[onchange*="applyWebsiteLanguage"]');
-      if (selector && translations[savedLang]) {
-        selector.value = savedLang;
-      }
-      window.applyWebsiteLanguage(savedLang);
-    });
-  })();
-                                     </script>
-                                     
+const translations={
+en:{tag:"Humanitarian Outreach & Community Support",menu:"Menu",home:"Home",aboutNav:"About",causesNav:"Our Causes",projectsNav:"Our Work",involvedNav:"Get Involved",contactNav:"Contact",kicker:"Compassion • Service • Hope",heroTitle:"Together, We Can Make a Difference.",heroText:"Standing alongside people and communities in need through compassion, practical support and meaningful humanitarian outreach.",explore:"Explore Our Causes",connect:"Connect With Us",aboutTitle:"Who We Are",aboutText:"WTL Foundation is committed to humanitarian outreach and community support. We believe that kindness, solidarity and responsible action can help build stronger, more hopeful communities.",aboutText2:"We aim to work with people, partners and volunteers to support initiatives that respond to human needs and uphold dignity.",missionTitle:"Our Mission",missionText:"To serve with compassion, support those facing hardship and encourage lasting positive change through community-centered humanitarian efforts.",causesTitle:"Our Causes",causesText:"We focus on caring, practical initiatives that can make a meaningful difference.",cause1Title:"Aid for Those in Need",cause1Text:"Supporting individuals and families experiencing hardship with thoughtful, practical assistance.",cause2Title:"Community Support",cause2Text:"Encouraging local efforts that nurture care, belonging and community resilience.",cause3Title:"Humanitarian Outreach",cause3Text:"Promoting collaborative initiatives to respond to community needs with dignity and care.",projectsTitle:"Our Work",projectsText:"This space will share updates about our initiatives, activities and community impact as our work grows.",projectPlaceholderTitle:"Projects and Updates",projectPlaceholderText:"New project announcements and activity reports will be published here. Visit again to follow our journey.",involvedTitle:"Be Part of the Difference",involvedText:"Whether through volunteering, collaboration, sharing our message or offering ideas, every constructive contribution can help strengthen community efforts.",volTitle:"Volunteer",volText:"Explore ways to share time and skills in support of humanitarian initiatives.",partnerTitle:"Collaborate",partnerText:"Connect with us to explore partnerships and community-focused projects.",shareTitle:"Share Our Mission",shareText:"Help spread awareness of our work and the importance of compassion.",contactTitle:"Contact WTL Foundation",contactText:"For enquiries, collaboration or information, we'd be glad to hear from you.",websiteLabel:"Website:",emailBtn:"Email Us",rights:"All rights reserved.",slogan:"Together, we can make a difference."},
+ar:{tag:"الإغاثة الإنسانية ودعم المجتمع",menu:"القائمة",home:"الرئيسية",aboutNav:"من نحن",causesNav:"مجالاتنا",projectsNav:"أعمالنا",involvedNav:"ساهم معنا",contactNav:"اتصل بنا",kicker:"رحمة • خدمة • أمل",heroTitle:"معًا، نستطيع إحداث فرق.",heroText:"نقف إلى جانب الأفراد والمجتمعات المحتاجة من خلال الرحمة والدعم العملي والعمل الإنساني الهادف.",explore:"تعرّف على مجالاتنا",connect:"تواصل معنا",aboutTitle:"من نحن",aboutText:"تلتزم مؤسسة WTL بالإغاثة الإنسانية ودعم المجتمع. ونؤمن بأن الرحمة والتعاون والعمل المسؤول يسهم في بناء مجتمعات أقوى وأكثر أملًا.",aboutText2:"نسعى إلى التعاون مع الأفراد والشركاء والمتطوعين لدعم المبادرات التي تلبي الاحتياجات الإنسانية وتحفظ كرامة الإنسان.",missionTitle:"رسالتنا",missionText:"خدمة الناس برحمة، ومساندة من يواجهون ظروفًا صعبة، وتعزيز التغيير الإيجابي المستدام من خلال المبادرات الإنسانية المجتمعية.",causesTitle:"مجالاتنا",causesText:"نركز على مبادرات عملية وهادفة تسهم في إحداث أثر إيجابي.",cause1Title:"مساعدة المحتاجين",cause1Text:"مساندة الأفراد والأسر التي تمر بظروف صعبة من خلال الدعم العملي المناسب.",cause2Title:"دعم المجتمع",cause2Text:"تشجيع المبادرات المحلية التي تعزز التكافل والانتماء والقدرة على مواجهة التحديات.",cause3Title:"العمل الإنساني",cause3Text:"تعزيز المبادرات المشتركة للاستجابة لاحتياجات المجتمع برعاية واحترام.",projectsTitle:"أعمالنا",projectsText:"سنشارك هنا أخبار مبادراتنا وأنشطتنا وأثر أعمالنا في المجتمع مع نمو المؤسسة.",projectPlaceholderTitle:"المشاريع والأخبار",projectPlaceholderText:"سيتم نشر إعلانات المشاريع والتقارير هنا. تابعوا رحلتنا.",involvedTitle:"كن جزءًا من التغيير",involvedText:"سواء بالتطوع أو التعاون أو نشر رسالتنا أو تقديم الأفكار، فإن كل مساهمة بناءة تساعد في تعزيز العمل المجتمعي.",volTitle:"التطوع",volText:"تعرف على فرص مشاركة الوقت والمهارات لدعم المبادرات الإنسانية.",partnerTitle:"التعاون",partnerText:"تواصل معنا لاستكشاف الشراكات والمشاريع المجتمعية.",shareTitle:"انشر رسالتنا",shareText:"ساعد في نشر الوعي بأعمالنا وأهمية الرحمة والتكافل.",contactTitle:"تواصل مع مؤسسة WTL",contactText:"يسعدنا التواصل معكم للاستفسارات أو التعاون أو الحصول على المعلومات.",websiteLabel:"الموقع:",emailBtn:"راسلنا",rights:"جميع الحقوق محفوظة.",slogan:"معًا، نستطيع إحداث فرق."}};
+function applyLang(lang){const l=translations[lang]?lang:"en";document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(translations[l][k])el.textContent=translations[l][k]});document.getElementById("language").value=l;try{localStorage.setItem("wtl_lang",l)}catch(e){}}
+document.getElementById("language").addEventListener("change",e=>applyLang(e.target.value));
+const nav=document.getElementById("nav"),mb=document.getElementById("menuBtn");mb.addEventListener("click",()=>{nav.classList.toggle("open");mb.setAttribute("aria-expanded",nav.classList.contains("open"))});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");mb.setAttribute("aria-expanded","false")}));
+let l="en";try{l=localStorage.getItem("wtl_lang")||"en"}catch(e){}applyLang(l);
+</script>
+</body>
+</html>
